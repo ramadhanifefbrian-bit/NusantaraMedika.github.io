@@ -1,0 +1,1167 @@
+/* ==========================================================
+   NeoSantara Medika HIS Splash Screen
+   Premium Enterprise UI
+   Part 1/3
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+    background:#071B38;
+}
+
+/*==================================================
+BACKGROUND
+==================================================*/
+
+body{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:
+
+radial-gradient(circle at top,#2C8DFF 0%,transparent 30%),
+
+radial-gradient(circle at bottom,#0C284C 0%,transparent 40%),
+
+linear-gradient(135deg,#071B38,#0D3766,#154E89);
+
+position:relative;
+
+}
+
+/*==================================================
+DIGITAL GRID
+==================================================*/
+
+.bg-grid{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+background-image:
+
+linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),
+
+linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);
+
+background-size:50px 50px;
+
+animation:gridMove 15s linear infinite;
+
+opacity:.6;
+
+}
+
+@keyframes gridMove{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(50px);
+
+}
+
+}
+
+/*==================================================
+OVERLAY
+==================================================*/
+
+.overlay{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+background:linear-gradient(
+
+to bottom,
+
+rgba(0,0,0,.05),
+
+rgba(0,0,0,.45)
+
+);
+
+backdrop-filter:blur(2px);
+
+}
+
+/*==================================================
+GLOW
+==================================================*/
+
+.glow{
+
+position:absolute;
+
+border-radius:50%;
+
+filter:blur(120px);
+
+opacity:.35;
+
+animation:glowMove 8s infinite alternate;
+
+}
+
+.glow1{
+
+width:350px;
+
+height:350px;
+
+background:#25A7FF;
+
+left:-100px;
+
+top:-80px;
+
+}
+
+.glow2{
+
+width:400px;
+
+height:400px;
+
+background:#66D0FF;
+
+right:-120px;
+
+bottom:-120px;
+
+}
+
+@keyframes glowMove{
+
+from{
+
+transform:scale(1);
+
+}
+
+to{
+
+transform:scale(1.2);
+
+}
+
+}
+
+/*==================================================
+FLOATING MEDICAL CROSS
+==================================================*/
+
+.cross{
+
+position:absolute;
+
+color:rgba(255,255,255,.12);
+
+font-size:34px;
+
+font-weight:bold;
+
+animation:floating 8s ease-in-out infinite;
+
+user-select:none;
+
+}
+
+.c1{
+
+top:15%;
+
+left:12%;
+
+animation-delay:0s;
+
+}
+
+.c2{
+
+right:16%;
+
+top:22%;
+
+animation-delay:2s;
+
+}
+
+.c3{
+
+left:18%;
+
+bottom:18%;
+
+animation-delay:3s;
+
+}
+
+.c4{
+
+right:12%;
+
+bottom:25%;
+
+animation-delay:5s;
+
+}
+
+@keyframes floating{
+
+0%{
+
+transform:translateY(0px) rotate(0deg);
+
+}
+
+50%{
+
+transform:translateY(-18px) rotate(180deg);
+
+}
+
+100%{
+
+transform:translateY(0px) rotate(360deg);
+
+}
+
+}
+
+/*==================================================
+MAIN CONTAINER
+==================================================*/
+
+.container{
+
+position:relative;
+
+z-index:20;
+
+width:560px;
+
+max-width:90%;
+
+}
+
+.glass{
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:28px;
+
+padding:45px;
+
+backdrop-filter:blur(20px);
+
+box-shadow:
+
+0 0 60px rgba(0,0,0,.35),
+
+0 0 20px rgba(0,162,255,.15);
+
+}
+
+/*==================================================
+LOGO
+==================================================*/
+
+.logo-area{
+
+position:relative;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+margin-bottom:20px;
+
+}
+
+.logo{
+
+width:250px;
+
+animation:logoPop 1.8s ease;
+
+filter:
+
+drop-shadow(0 0 12px rgba(255,255,255,.4))
+
+drop-shadow(0 0 40px rgba(0,180,255,.6));
+
+z-index:2;
+
+}
+
+@keyframes logoPop{
+
+0%{
+
+transform:scale(.5);
+
+opacity:0;
+
+}
+
+100%{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+/*==================================================
+LIGHT SWEEP
+==================================================*/
+
+.light{
+
+position:absolute;
+
+width:70px;
+
+height:300px;
+
+background:linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.55),
+
+transparent
+
+);
+
+transform:rotate(25deg);
+
+left:-120px;
+
+animation:lightSweep 4s infinite;
+
+}
+
+@keyframes lightSweep{
+
+0%{
+
+left:-220px;
+
+}
+
+100%{
+
+left:330px;
+
+}
+
+}
+
+/*==================================================
+TITLE
+==================================================*/
+
+h1{
+
+text-align:center;
+
+font-size:34px;
+
+font-weight:700;
+
+color:white;
+
+letter-spacing:1px;
+
+text-shadow:0 0 12px rgba(0,183,255,.6);
+
+margin-top:10px;
+
+}
+
+h2{
+
+text-align:center;
+
+font-size:18px;
+
+font-weight:400;
+
+color:#DCEFFF;
+
+letter-spacing:3px;
+
+margin-top:8px;
+
+margin-bottom:25px;
+
+}
+/*==================================================
+STATUS TEXT
+==================================================*/
+
+.status{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+margin-top:15px;
+
+margin-bottom:25px;
+
+}
+
+#status{
+
+font-size:16px;
+
+font-weight:500;
+
+color:#DFF5FF;
+
+letter-spacing:1px;
+
+text-align:center;
+
+animation:statusBlink 2s infinite;
+
+}
+
+@keyframes statusBlink{
+
+0%,100%{
+
+opacity:1;
+
+}
+
+50%{
+
+opacity:.55;
+
+}
+
+}
+
+/*==================================================
+PROGRESS BAR
+==================================================*/
+
+.progress{
+
+position:relative;
+
+width:100%;
+
+height:14px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:40px;
+
+overflow:hidden;
+
+border:1px solid rgba(255,255,255,.12);
+
+box-shadow:
+
+inset 0 0 8px rgba(255,255,255,.08),
+
+0 0 20px rgba(0,180,255,.15);
+
+}
+
+.progress::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.08),
+
+transparent
+
+);
+
+animation:progressLight 2s linear infinite;
+
+}
+
+.progress-bar{
+
+height:100%;
+
+width:0%;
+
+border-radius:40px;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+#00A8FF,
+
+#49D3FF,
+
+#9BE7FF,
+
+#49D3FF,
+
+#00A8FF
+
+);
+
+background-size:300%;
+
+box-shadow:
+
+0 0 15px #42d9ff,
+
+0 0 30px #42d9ff;
+
+transition:width .2s linear;
+
+animation:gradientMove 3s linear infinite;
+
+}
+
+@keyframes gradientMove{
+
+0%{
+
+background-position:0%;
+
+}
+
+100%{
+
+background-position:300%;
+
+}
+
+}
+
+@keyframes progressLight{
+
+0%{
+
+transform:translateX(-100%);
+
+}
+
+100%{
+
+transform:translateX(100%);
+
+}
+
+}
+
+/*==================================================
+PERCENT
+==================================================*/
+
+#percent{
+
+margin-top:18px;
+
+text-align:center;
+
+font-size:30px;
+
+font-weight:700;
+
+color:white;
+
+text-shadow:
+
+0 0 10px #00D2FF,
+
+0 0 20px #00D2FF;
+
+letter-spacing:2px;
+
+}
+
+/*==================================================
+ECG AREA
+==================================================*/
+
+.ecg{
+
+margin-top:35px;
+
+height:70px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow:hidden;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+padding-top:20px;
+
+}
+
+.line{
+
+position:relative;
+
+width:100%;
+
+height:3px;
+
+background:rgba(255,255,255,.08);
+
+overflow:hidden;
+
+}
+
+.line::before{
+
+content:"";
+
+position:absolute;
+
+left:-25%;
+
+top:-28px;
+
+width:25%;
+
+height:60px;
+
+background-repeat:no-repeat;
+
+background-size:100% 100%;
+
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 60'%3E%3Cpolyline points='0,30 30,30 45,28 60,30 80,30 95,5 110,55 130,30 160,30 180,20 200,30 220,30' stroke='%2300E5FF' stroke-width='3' fill='none'/%3E%3C/svg%3E");
+
+filter:drop-shadow(0 0 8px cyan);
+
+animation:ecgMove 2.2s linear infinite;
+
+}
+
+@keyframes ecgMove{
+
+0%{
+
+left:-25%;
+
+}
+
+100%{
+
+left:100%;
+
+}
+
+}
+
+/*==================================================
+FOOTER
+==================================================*/
+
+.footer{
+
+margin-top:25px;
+
+text-align:center;
+
+font-size:13px;
+
+color:#BFE7FF;
+
+letter-spacing:1px;
+
+opacity:.9;
+
+}
+
+/*==================================================
+RESPONSIVE
+==================================================*/
+
+@media(max-width:768px){
+
+.glass{
+
+padding:30px;
+
+}
+
+.logo{
+
+width:180px;
+
+}
+
+h1{
+
+font-size:26px;
+
+}
+
+h2{
+
+font-size:14px;
+
+letter-spacing:2px;
+
+}
+
+#percent{
+
+font-size:24px;
+
+}
+
+#status{
+
+font-size:14px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.container{
+
+width:95%;
+
+}
+
+.glass{
+
+padding:22px;
+
+border-radius:18px;
+
+}
+
+.logo{
+
+width:150px;
+
+}
+
+h1{
+
+font-size:22px;
+
+}
+
+h2{
+
+font-size:12px;
+
+}
+
+.progress{
+
+height:10px;
+
+}
+
+.ecg{
+
+height:50px;
+
+}
+
+.footer{
+
+font-size:11px;
+
+}
+
+}
+/*==================================================
+PARTICLES BACKGROUND
+==================================================*/
+
+.particles{
+    position:absolute;
+    inset:0;
+    overflow:hidden;
+    z-index:1;
+}
+
+.particles span{
+    position:absolute;
+    display:block;
+    width:4px;
+    height:4px;
+    border-radius:50%;
+    background:rgba(255,255,255,.65);
+    box-shadow:0 0 10px #7fdfff;
+    animation:particleFloat linear infinite;
+}
+
+.particles span:nth-child(1){left:10%;animation-duration:12s;animation-delay:0s;}
+.particles span:nth-child(2){left:20%;animation-duration:18s;animation-delay:2s;}
+.particles span:nth-child(3){left:30%;animation-duration:14s;animation-delay:4s;}
+.particles span:nth-child(4){left:40%;animation-duration:20s;animation-delay:1s;}
+.particles span:nth-child(5){left:50%;animation-duration:16s;animation-delay:5s;}
+.particles span:nth-child(6){left:60%;animation-duration:22s;animation-delay:2s;}
+.particles span:nth-child(7){left:70%;animation-duration:17s;animation-delay:3s;}
+.particles span:nth-child(8){left:80%;animation-duration:19s;animation-delay:1s;}
+.particles span:nth-child(9){left:90%;animation-duration:15s;animation-delay:6s;}
+.particles span:nth-child(10){left:95%;animation-duration:21s;animation-delay:4s;}
+
+@keyframes particleFloat{
+
+0%{
+transform:translateY(110vh) scale(.5);
+opacity:0;
+}
+
+10%{
+opacity:1;
+}
+
+90%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-20vh) scale(1.3);
+opacity:0;
+}
+
+}
+
+/*==================================================
+SCAN LINE
+==================================================*/
+
+body::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+top:-100%;
+
+width:100%;
+
+height:100%;
+
+background:linear-gradient(
+
+180deg,
+
+transparent,
+
+rgba(0,255,255,.08),
+
+transparent
+
+);
+
+animation:scanLine 6s linear infinite;
+
+pointer-events:none;
+
+z-index:3;
+
+}
+
+@keyframes scanLine{
+
+0%{
+top:-100%;
+}
+
+100%{
+top:100%;
+}
+
+}
+
+/*==================================================
+HUD CORNERS
+==================================================*/
+
+.glass::before,
+.glass::after{
+
+content:"";
+
+position:absolute;
+
+width:60px;
+
+height:60px;
+
+border:2px solid rgba(0,255,255,.35);
+
+}
+
+.glass::before{
+
+left:15px;
+
+top:15px;
+
+border-right:none;
+
+border-bottom:none;
+
+}
+
+.glass::after{
+
+right:15px;
+
+bottom:15px;
+
+border-left:none;
+
+border-top:none;
+
+}
+
+/*==================================================
+GLASS SHINE
+==================================================*/
+
+.glass{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.glass::selection{
+
+background:#00d5ff;
+
+color:#fff;
+
+}
+
+.glass .shine{
+
+position:absolute;
+
+top:-150%;
+
+left:-50%;
+
+width:60%;
+
+height:300%;
+
+background:linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.08),
+
+transparent
+
+);
+
+transform:rotate(25deg);
+
+animation:glassShine 8s linear infinite;
+
+}
+
+@keyframes glassShine{
+
+0%{
+
+left:-70%;
+
+}
+
+100%{
+
+left:170%;
+
+}
+
+}
+
+/*==================================================
+LOGO GLOW PULSE
+==================================================*/
+
+.logo{
+
+animation:
+
+logoPop 1.5s ease,
+
+logoGlow 3s ease-in-out infinite;
+
+}
+
+@keyframes logoGlow{
+
+0%,100%{
+
+filter:
+drop-shadow(0 0 8px #2ad8ff)
+drop-shadow(0 0 20px #2ad8ff);
+
+}
+
+50%{
+
+filter:
+drop-shadow(0 0 20px #8ff4ff)
+drop-shadow(0 0 45px #8ff4ff);
+
+}
+
+}
+
+/*==================================================
+LOADING DOTS
+==================================================*/
+
+#status::after{
+
+content:"";
+
+display:inline-block;
+
+width:18px;
+
+text-align:left;
+
+animation:dots 1.5s infinite;
+
+}
+
+@keyframes dots{
+
+0%{content:"";}
+25%{content:".";}
+50%{content:"..";}
+75%{content:"...";}
+100%{content:"";}
+
+}
+
+/*==================================================
+FADE OUT
+==================================================*/
+
+.fade-out{
+
+animation:fadeOut .8s forwards;
+
+}
+
+@keyframes fadeOut{
+
+0%{
+
+opacity:1;
+
+}
+
+100%{
+
+opacity:0;
+
+visibility:hidden;
+
+}
+
+}
+
+/*==================================================
+PREMIUM SHADOW
+==================================================*/
+
+.glass{
+
+box-shadow:
+0 0 40px rgba(0,0,0,.45),
+0 0 80px rgba(0,170,255,.15),
+0 0 120px rgba(0,170,255,.08);
+
+}
+.clock-area{
+    text-align:center;
+    margin-top:15px;
+}
+
+#clock{
+    color:#bdeeff;
+    font-size:14px;
+    letter-spacing:2px;
+    font-weight:500;
+}
+/*==================================================
+END CSS
+==================================================*/
